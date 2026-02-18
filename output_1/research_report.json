@@ -1,0 +1,70 @@
+{
+    "research_list": [
+        {
+            "name": "Nvidia",
+            "market_position": "Nvidia is the undisputed leader in the AI hardware and GPU market, holding approximately 90% AI accelerator market share in 2025 and 93% server GPU market share in 2024. Its CUDA software stack creates a significant competitive moat, and it continues to outpace competitors due to relentless innovation and first-mover advantage in AI hardware. The company posted $60.92 billion in revenue for 2024, a 126% YoY surge.",
+            "future_outlook": "Nvidia projects revenue to exceed $43 billion in Q1 FY2026, driven by demand from AI and data center applications. Strategic rollouts like the Blackwell architecture fuel optimism. The global AI chip market is expected to grow more than 50% annually through 2029. Analysts foresee significant price appreciation and industry dominance continuing through the decade.",
+            "investment_potential": "Nvidia offers exceptional growth potential for investors seeking exposure to AI, HPC, and GPU sectors, but high valuations and increasing semiconductor competition should be considered. Its leadership and market expansion make it suitable for growth-oriented portfolios."
+        },
+        {
+            "name": "Amazon",
+            "market_position": "Amazon dominates US e-commerce with a 37.6% market share in 2025, on track for almost 41% by year-end. Its Amazon Web Services (AWS) division is the second-largest global cloud provider and contributes heavily to profits. It is also the third-largest advertising platform in the US, generating $46 billion+ in ad revenue. Amazon’s diversification and supply chain prowess make it a formidable competitor across multiple verticals.",
+            "future_outlook": "Amazon’s 2024 revenue totaled $638 billion, up 11% YoY. Major capital expenditures ($200 billion projected by 2026) are earmarked for logistics, cloud expansion, and AI infrastructure. Cloud and logistics continue as pillars for growth, while innovation in advertising and technology is expected to enhance margins and expansion prospects.",
+            "investment_potential": "Amazon's blend of ecommerce, cloud, and advertising offers a strong case for long-term growth investors. Heavy capital spends and pressure on margins warrant close monitoring, but innovation and market position support a positive investment thesis for diversified portfolios."
+        },
+        {
+            "name": "Microsoft",
+            "market_position": "Microsoft is the second-largest cloud provider globally via Azure, with a 20-25% market share. In 2024, total revenue exceeded $245 billion, with Intelligent Cloud contributing approximately $120 billion. It remains highly competitive in enterprise software, cloud, and productivity tools, maintaining a leading market position amid heavy competition from AWS and Google Cloud.",
+            "future_outlook": "Microsoft’s robust cloud adoption and integration of generative AI continue to drive growth, supporting steady double-digit revenue expansion. The company is expanding its SaaS offerings and making further inroads in AI-driven enterprise solutions. Gaming remains a key vertical despite temporary setbacks.",
+            "investment_potential": "Microsoft appeals to investors seeking core technology exposure, combining stability, growth, and strong free cash flow generation. Its leadership in cloud and AI, backed by diversified revenue streams, make it an attractive choice for both growth and dividend-focused investors."
+        },
+        {
+            "name": "Google (Alphabet Inc.)",
+            "market_position": "Alphabet (Google) leads in global digital advertising and is among the top three US cloud providers. It boasts a revenue of approximately $350 billion in 2024 and maintains dominant positions in search, advertising, and YouTube. The company is rapidly expanding its AI and cloud services footprint.",
+            "future_outlook": "Alphabet is investing heavily in AI infrastructure, planning to almost double last year's AI spend, previously $91.4 billion. With steady cloud expansion and AI innovation, analysts project sustained double-digit growth. Strong cash flows backstop continued R&D and capital allocation.",
+            "investment_potential": "Alphabet offers robust growth potential in advertising, cloud, and AI, with a moderate valuation compared to peers. It is suitable for investors seeking growth exposure in dominant tech franchises, with innovation positioning it well for the future."
+        },
+        {
+            "name": "Uber Technologies Inc.",
+            "market_position": "Uber holds a ~76% share of US ride-hailing and 26.1% of US food delivery (Uber Eats) as of 2024. The network has 30 million Uber One members, reflecting deep platform engagement and loyalty. It has rebounded to solid profitability metrics after years of losses.",
+            "future_outlook": "Uber’s 2024 gross bookings were $163 billion, with Q1 2025 revenue up 14% YoY. It is aggressively pursuing autonomous vehicles, logistics, and expanding its global presence. Growth in membership/reward programs continues to improve margins and stickiness.",
+            "investment_potential": "Uber presents a compelling growth story with improving financials and robust expansion plans. However, regulatory risks, competition, and a history of thin margins suggest investors should weigh growth against potential volatility."
+        },
+        {
+            "name": "PayPal Holdings Inc.",
+            "market_position": "PayPal is a leader in the digital payments space, controlling approximately 45% of the online payments market as of late 2024. It competes in a fragmented market but remains a go-to for merchants and consumers and is growing its 'buy now, pay later' business rapidly.",
+            "future_outlook": "2024 revenue reached $31.8 billion (+6.8% YoY). Free cash flow remains strong at $6.8 billion, projected to remain above $6 billion in 2025. PayPal is consolidating its payments ecosystem and driving innovation for resumed growth.",
+            "investment_potential": "PayPal is attractive for digital payment exposure with resilient cash flows, but faces heightened challenge from Apple, Stripe, and legacy banks. It suits investors seeking stability and innovation, albeit with caution due to rising competition."
+        },
+        {
+            "name": "HP Inc.",
+            "market_position": "HP ranks #2 worldwide in PC shipments in 2024, with stable, if slightly declining, top-line performance. It shows particular strength in commercial systems (Q1 2025 +10%). The PC market is mature and intensely competitive, and HP is focusing on efficiency and profitability.",
+            "future_outlook": "2024 net revenue was $53.6 billion, with projected free cash flow between $3.1–$3.6 billion. Margins and EPS are stable but growth is constrained by market maturity. The innovation track focuses on new PC platforms and cost management.",
+            "investment_potential": "HP is suited for conservative, income-oriented investors. The company offers a safe yield and stable cash flows but limited long-term growth potential given the mature hardware market."
+        },
+        {
+            "name": "Accenture plc",
+            "market_position": "Accenture is the world’s largest consulting/professional services company with nearly $65 billion in FY2024 revenue. It grows steadily, gaining share through strong digital, cloud, and AI-related services built on partnerships with major cloud providers.",
+            "future_outlook": "Top-line growth is solid, with a 7.4% YoY revenue increase and nearly 40% expansion since 2021. Generative AI and digital consulting are key tailwinds. The company continues to win enterprise transformation deals across all industries.",
+            "investment_potential": "Accenture is a premier pick for exposure to IT consulting and digital transformation, with consistent growth, strong margins, and durable demand. Best suited for investors seeking steady performance and low volatility in the tech service sector."
+        },
+        {
+            "name": "Rocket Lab Corporation",
+            "market_position": "Rocket Lab is an emerging leader in aerospace launch, growing revenue by 78% YoY to $436 million in 2024. It boasts a robust backlog with a significant market position in small-satellite launches, focusing on flexible, lower-cost missions.",
+            "future_outlook": "Revenue is forecast to grow over 30% in 2025. While the firm is still loss-making, margins are improving. It is diversifying into space systems (satellites) and developing new heavier-lift launchers while working to overcome typical sector-related execution risks.",
+            "investment_potential": "Rocket Lab is a speculative, high-upside investment in the expanding commercial space sector, appealing to risk-tolerant investors. Major risks include technology execution, launch failures, and lengthy timelines to profitability."
+        },
+        {
+            "name": "Palantir Technologies Inc.",
+            "market_position": "Palantir is a top-tier data analytics and AI software provider with 29% 2024 revenue growth to $2.87 billion. It secures large government and commercial contracts, including a $10 billion US Army contract, and enjoys a powerful position in the public sector.",
+            "future_outlook": "Palantir’s non-GAAP profits surged 83% in 2025, and its 'Rule of 40' metric far exceeds peers, indicating strong growth/profitability tradeoff. It is pivoting to agentic AI to accelerate future revenues, with strong visibility from government contracts.",
+            "investment_potential": "Palantir is attractive for investors seeking AI and defense data exposure with strong contractual revenue base. Investors must weigh high valuation and customer concentration risks."
+        },
+        {
+            "name": "Workday Inc.",
+            "market_position": "Workday is a recognized leader in enterprise cloud software for HR and financial management, consistently ranked by Gartner as a top choice. It serves major global clients and has maintained high-growth rates in annual recurring revenue.",
+            "future_outlook": "Workday projects FY2025 subscription revenues up 17% to $7.7 billion. Operating margins are expanding as large enterprise adoption of cloud HR and finance platforms rises—it continues to lead innovation in its category.",
+            "investment_potential": "Workday is well-suited to growth investors targeting SaaS, with a large addressable market and strong industry standing. Competitive intensity in SaaS warrants ongoing review, but fundamentals are strong."
+        }
+    ]
+}
